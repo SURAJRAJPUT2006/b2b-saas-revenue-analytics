@@ -4,8 +4,6 @@
 
 [![Looker Dashboard](https://img.shields.io/badge/Executive_Dashboard-Looker_Studio-4285F4?style=for-the-badge&logo=google)](https://datastudio.google.com/reporting/63493602-4b12-4f11-928a-4eb91acbc790/page/p_n1xeecef4d)
 
-[![Founder Memo](https://github.com/SURAJRAJPUT2006/b2b-saas-revenue-analytics/blob/main/docs/3-Day%20SaaS%20Revenue%20Leak%20Diagnostic%20And%20Founder%20memo.pdf)
-
 ## Executive Summary
 
 Velocity SaaS is a portfolio revenue-analytics project designed to demonstrate how an early-stage B2B SaaS team could investigate MRR movement, churn concentration, usage decay, and Customer Success priorities.
