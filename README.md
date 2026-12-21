@@ -4,7 +4,7 @@
 
 [![Looker Dashboard](https://img.shields.io/badge/Executive_Dashboard-Looker_Studio-4285F4?style=for-the-badge&logo=google)](https://datastudio.google.com/reporting/63493602-4b12-4f11-928a-4eb91acbc790/page/p_n1xeecef4d)
 
-[![Founder Memo](https://img.shields.io/badge/Strategy_Brief-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader)](docs/Founder_Memo_Suraj_Rajput.pdf)
+[![Founder Memo](docs/3-Day SaaS Revenue Leak Diagnostic And Founder memo.pdf)](docs/Founder_Memo_Suraj_Rajput.pdf)
 
 ## Executive Summary
 
